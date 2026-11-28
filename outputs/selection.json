@@ -1,0 +1,108 @@
+{
+  "product": "XGBoost",
+  "configs": {
+    "Persistence": {},
+    "LinearRegression": {},
+    "RandomForest": {
+      "n_estimators": 100,
+      "max_depth": null
+    },
+    "XGBoost": {
+      "n_estimators": 200,
+      "max_depth": 5
+    }
+  },
+  "rule": [
+    "mae_slots",
+    "rmse_slots",
+    "family_order",
+    "grid_order"
+  ],
+  "family_order": [
+    "Persistence",
+    "LinearRegression",
+    "RandomForest",
+    "XGBoost"
+  ],
+  "grid": {
+    "Persistence": [
+      {}
+    ],
+    "LinearRegression": [
+      {}
+    ],
+    "RandomForest": [
+      {
+        "n_estimators": 100,
+        "max_depth": 8
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": null
+      }
+    ],
+    "XGBoost": [
+      {
+        "n_estimators": 100,
+        "max_depth": 3
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 5
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 3
+      },
+      {
+        "n_estimators": 200,
+        "max_depth": 5
+      }
+    ]
+  },
+  "seed": 42,
+  "n_jobs": 2,
+  "high_occupancy": 0.85,
+  "features": [
+    "parking_id",
+    "capacity",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "occupancy_rate",
+    "lag_1_rate",
+    "delta_rate"
+  ],
+  "eligible_ids": [
+    "BHMBCCMKT01",
+    "BHMBCCPST01",
+    "BHMBCCSNH01",
+    "BHMBCCTHL01",
+    "BHMBRCBRG01",
+    "BHMBRCBRG02",
+    "BHMBRCBRG03",
+    "BHMEURBRD01",
+    "BHMEURBRD02",
+    "BHMMBMMBX01",
+    "BHMNCPHST01",
+    "BHMNCPLDH01",
+    "BHMNCPNHS01",
+    "BHMNCPNST01",
+    "BHMNCPPLS01",
+    "BHMNCPRAN01",
+    "Broad Street",
+    "Bull Ring",
+    "NIA Car Parks",
+    "NIA South",
+    "Others-CCCPS105a",
+    "Others-CCCPS119a",
+    "Others-CCCPS133",
+    "Others-CCCPS135a",
+    "Others-CCCPS202",
+    "Others-CCCPS8",
+    "Others-CCCPS98",
+    "Shopping"
+  ],
+  "dataset_sha256": "f1e28b9c697769a1a05cd20148241b60b1a73fee4907611163efc6fd9d12770a",
+  "validation_sha256": "6d492831f124cf85f25ef901379d061137478d2086c68e7e7d1468c189dec839"
+}

@@ -1,0 +1,3 @@
+Jalankan `python -m pytest -q` dari root dalam .venv. Tes data memeriksa integritas CSV, grid, lag, label dan split. Tes integrasi memakai artefak beku untuk memeriksa hasil replay, ranking, persistence, pemilihan validasi dan rekonstruksi metrik. Seluruh tes dapat dijalankan tanpa training.
+
+`test_dashboard.py` menambahkan tujuh tes fase 3. AppTest memeriksa widget dan output nyata. Tes cakupan menjalankan engine pada semua waktu replay dengan riwayat terbatas sampai waktu prediksi dan mencocokkan hasil berlabel dengan prediksi tersimpan. Manifest SHA-256 di docs/ merekam keadaan sebelum implementasi dashboard.

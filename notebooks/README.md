@@ -1,0 +1,1 @@
+`01_eda_train.ipynb` membaca periode training dan menyimpan empat grafik. `02_modeling.ipynb` membaca keputusan serta CSV eksperimen dan menyimpan tiga grafik evaluasi. Keduanya menyertakan output eksekusi Python 3.12.14. Perintah reproduksi ada di [ringkasan fase 2](../docs/PHASE2.md).

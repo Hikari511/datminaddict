@@ -1,0 +1,4 @@
+split,inputs,ids,labelled,input_only,days
+test,5456,28,5322,134,14
+train,20639,28,20275,364,50
+validation,3406,28,3274,132,9

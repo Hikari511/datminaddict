@@ -1,0 +1,8 @@
+* text=auto
+# Pertahankan byte sumber dan artefak yang dicatat dalam manifest SHA-256.
+data/** -text whitespace=trailing-space,cr-at-eol
+outputs/** -text whitespace=trailing-space,cr-at-eol
+src/*.py -text whitespace=trailing-space,cr-at-eol
+notebooks/*.ipynb -text whitespace=trailing-space,cr-at-eol
+*.png binary
+*.joblib binary
